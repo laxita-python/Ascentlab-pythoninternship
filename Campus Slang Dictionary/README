@@ -1,0 +1,42 @@
+# Slang Dictionary
+
+## Description
+Slang Dictionary is a simple Python project that allows users to store and manage slang words and their meanings.
+
+## Features
+- Search for slang words.
+- Add new slang words.
+- Edit existing meanings.
+- Delete slang words.
+- Display all available slang words.
+- Exit the program.
+
+## Requirements
+- Python 3.x
+- No external libraries required.
+
+## How to Run
+```bash
+python slang_dictionary.py
+```
+
+## How to Use
+1. Run the program.
+2. Select an option from the menu.
+3. Search, add, edit, delete, or display slang words.
+
+## Data Storage
+The dictionary uses a Python dictionary. Changes are stored only while the program is running and are lost when it exits.
+
+## Technologies Used
+- Python
+- Dictionaries
+- Loops
+- Conditional Statements
+
+## Project Structure
+```text
+Slang-Dictionary/
+├── slang_dictionary.py
+└── README.md
+```

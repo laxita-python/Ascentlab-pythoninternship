@@ -1,0 +1,45 @@
+# Password Tool
+
+## Description
+Password Tool is a Python application that helps users generate secure passwords and check password strength.
+
+## Features
+- Generate random passwords.
+- Choose password length.
+- Include uppercase letters.
+- Include lowercase letters.
+- Include numbers.
+- Include special symbols.
+- Remove confusing characters.
+- Check password strength.
+
+## Requirements
+- Python 3.x
+- Secrets module (built into Python).
+- String module (built into Python).
+
+## How to Run
+```bash
+python password_tool.py
+```
+
+## How to Use
+1. Run the program.
+2. Choose password generation or password strength checking.
+3. Enter the required details.
+4. View your generated password or strength result.
+
+## Technologies Used
+- Python
+- Secrets Module
+- String Module
+
+## Security Note
+Use unique passwords for different accounts. Never share your passwords or store sensitive passwords in public repositories.
+
+## Project Structure
+```text
+Password-Tool/
+├── password_tool.py
+└── README.md
+```

@@ -1,0 +1,45 @@
+# Personal Diary
+
+## Description
+Personal Diary is a Python application that allows users to write, view, search, edit, and delete diary entries.
+
+## Features
+- Write new diary entries.
+- View saved entries.
+- Search entries using keywords.
+- View entries by date.
+- Edit existing entries.
+- Delete diary entries.
+- Store entries in a text file.
+
+## Requirements
+- Python 3.x
+- OS module (built into Python).
+- Datetime module (built into Python).
+
+## How to Run
+```bash
+python diary.py
+```
+
+## How to Use
+1. Run the program.
+2. Select an option from the menu.
+3. Write or manage your diary entries.
+
+## Data Storage
+Diary entries are saved in `diary.txt` and can be accessed again when the program is restarted.
+
+## Technologies Used
+- Python
+- File Handling
+- OS Module
+- Datetime Module
+
+## Project Structure
+```text
+Personal-Diary/
+├── diary.py
+├── diary.txt
+└── README.md
+```

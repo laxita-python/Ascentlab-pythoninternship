@@ -1,0 +1,56 @@
+# Weather App
+
+## Description
+Weather App is a Python application that retrieves weather information for a city using the Open-Meteo API.
+
+## Features
+- Search weather by city name.
+- Display current temperature.
+- Display feels-like temperature.
+- Show humidity.
+- Show wind speed.
+- Display weather conditions.
+- Retrieve weather information online.
+
+## Requirements
+- Python 3.x
+- Requests library.
+- Internet connection.
+
+## Installation
+
+Install the required library:
+
+```bash
+python -m pip install requests
+```
+
+## How to Run
+```bash
+python weather_app.py
+```
+
+## How to Use
+1. Run the program.
+2. Enter a city name.
+3. Wait for the weather information.
+4. View the current weather details.
+
+## API Used
+Open-Meteo API:
+https://open-meteo.com/
+
+The application uses Open-Meteo's geocoding and forecast services.
+
+## Technologies Used
+- Python
+- Requests
+- JSON
+- Open-Meteo API
+
+## Project Structure
+```text
+Weather-App/
+├── weather_app.py
+└── README.md
+```

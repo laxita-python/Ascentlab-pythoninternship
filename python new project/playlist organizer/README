@@ -1,0 +1,44 @@
+# Playlist Manager
+
+## Description
+Playlist Manager is a Python application that allows users to manage their favourite songs through a simple menu-driven program.
+
+## Features
+- Display all songs in the playlist.
+- Add new songs.
+- Remove songs.
+- Shuffle the playlist.
+- Sort songs alphabetically.
+- Find the longest song title.
+- Save songs in a text file.
+- Load saved songs when the program starts.
+
+## Requirements
+- Python 3.x
+- OS module (built into Python).
+- Random module (built into Python).
+
+## How to Run
+```bash
+python playlist_manager.py
+```
+
+## How to Use
+Run the program and select an option from the menu to manage your playlist.
+
+## Data Storage
+Songs are stored in `playlist.txt`, so they remain available after restarting the program.
+
+## Technologies Used
+- Python
+- File Handling
+- OS Module
+- Random Module
+
+## Project Structure
+```text
+Playlist-Manager/
+├── playlist_manager.py
+├── playlist.txt
+└── README.md
+```

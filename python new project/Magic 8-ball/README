@@ -1,0 +1,35 @@
+Magic 8 Ball 🎱
+A simple command-line Python game that gives a random answer to a question.
+Features
+- Ask a yes-or-no question.
+- Receive a randomly selected response.
+- Keep playing until you type quit.
+- Uses Python's built-in random module.
+Requirements
+- Python 3
+- No external packages required.
+Run
+Save the code as magic_8_ball.py, open the folder in VS Code, then run:
+python magic_8_ball.py
+If needed, use python3 magic_8_ball.py.
+Possible answers
+- Yes ofcourse
+- Repeat again
+- Not true
+- It is certain
+How to play
+1. Start the program.
+2. Type a question when prompted.
+3. Read the random answer.
+4. Ask another question or type quit to exit.
+Example
+Welcome to the Magic 8 Ball!
+Ask any yes or no question, or type 'quit' to exit.
+Ask your question: Will I have a good day?
+Yes definitely
+
+Ask your question: quit
+Goodbye! Thank you for playing.
+Project structure
+Magic-8-Ball/
+└── magic_8_ball.py

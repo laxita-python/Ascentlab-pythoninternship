@@ -1,0 +1,38 @@
+# Tip Calculator
+
+## Description
+Tip Calculator is a Python program that calculates the tip amount and total bill based on the bill amount and selected tip percentage.
+
+## Features
+- Calculate tip amount.
+- Calculate total bill.
+- Split bills equally between people.
+- Calculate custom percentage splits.
+- Display the amount each person needs to pay.
+
+## Requirements
+- Python 3.x
+- No external libraries required.
+
+## How to Run
+```bash
+python tip_calculator.py
+```
+
+## How to Use
+1. Enter the total bill amount.
+2. Enter the tip percentage.
+3. Choose how you want to split the bill.
+4. View the final amount.
+
+## Technologies Used
+- Python
+- Mathematical Operations
+- User Input and Output
+
+## Project Structure
+```text
+Tip-Calculator/
+├── tip_calculator.py
+└── README.md
+```
