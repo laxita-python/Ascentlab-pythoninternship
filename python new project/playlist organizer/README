@@ -1,44 +1,109 @@
-# Playlist Manager
+# 🎵 Playlist Organizer
 
-## Description
-Playlist Manager is a Python application that allows users to manage their favourite songs through a simple menu-driven program.
+A simple and interactive **Python-based Playlist Organizer** that allows users to manage their favourite songs through a menu-driven program. It supports adding, removing, displaying, shuffling, and sorting songs, along with finding the longest song title.
 
-## Features
-- Display all songs in the playlist.
-- Add new songs.
-- Remove songs.
-- Shuffle the playlist.
-- Sort songs alphabetically.
-- Find the longest song title.
-- Save songs in a text file.
-- Load saved songs when the program starts.
+## 🚀 Features
 
-## Requirements
-- Python 3.x
-- OS module (built into Python).
-- Random module (built into Python).
+- **Display Playlist:** View all songs currently saved in your playlist.
+- **Add Songs:** Add new songs to your playlist.
+- **Remove Songs:** Remove songs by entering their names.
+- **Shuffle Playlist:** Randomly rearrange the order of songs.
+- **Sort Alphabetically:** Arrange songs from A to Z.
+- **Find Longest Song:** Identify the song with the longest title.
+- **File Handling:** Automatically saves songs in `myplaylist.txt` so your playlist remains available after restarting the program.
+- **Duplicate Prevention:** Prevents adding the same song more than once, regardless of letter case.
 
-## How to Run
-```bash
-python playlist_manager.py
-```
+## 🛠️ Technologies Used
 
-## How to Use
-Run the program and select an option from the menu to manage your playlist.
+- **Python 3**
+- `random` module – For shuffling songs.
+- `pathlib` module – For managing the playlist file path.
+- File Handling – For saving and loading playlist data.
 
-## Data Storage
-Songs are stored in `playlist.txt`, so they remain available after restarting the program.
+## 📂 Project Structure
 
-## Technologies Used
-- Python
-- File Handling
-- OS Module
-- Random Module
-
-## Project Structure
 ```text
-Playlist-Manager/
-├── playlist_manager.py
-├── playlist.txt
+Playlist_Organizer/
+│
+├── Playist.py
+├── myplaylist.txt
 └── README.md
 ```
+
+*Note: The Python filename above should match your actual project filename.*
+
+## ▶️ How to Run
+
+1. Make sure Python is installed on your computer.
+2. Open the project folder in Visual Studio Code.
+3. Open the Python file.
+4. Run the program using the terminal:
+
+```bash
+python Playist.py
+```
+
+5. Select an option from the menu (1–7) to manage your playlist.
+
+## 📋 Menu Options
+
+| Option | Function |
+|---|---|
+| 1 | Display Playlist |
+| 2 | Add a Song |
+| 3 | Remove a Song |
+| 4 | Shuffle Playlist |
+| 5 | Sort Alphabetically |
+| 6 | Find Longest Song Title |
+| 7 | Exit |
+
+## 💾 Data Storage
+
+The program uses a text file named `myplaylist.txt` to store song titles.
+
+- Songs are automatically saved whenever the playlist is modified.
+- Existing songs are loaded when the program starts.
+- The playlist remains available even after closing and reopening the program.
+
+## 🧪 Testing
+
+All seven menu options were tested successfully.
+
+- Added multiple songs.
+- Displayed the playlist.
+- Removed songs using case-insensitive matching.
+- Shuffled the playlist.
+- Sorted songs alphabetically.
+- Found the longest song title.
+- Verified that saved songs were available after restarting the program.
+
+## 📚 What I Learned
+
+While building this project, I learned how to:
+
+- Work with Python lists and string methods.
+- Create and use functions.
+- Use loops and conditional statements.
+- Handle files using Python.
+- Import and use built-in modules.
+- Organize a menu-driven application.
+- Save and retrieve data using file handling.
+- Test and debug errors in a Python program.
+
+## 🔧 Future Improvements
+
+- Add song search functionality.
+- Allow editing existing song titles.
+- Add song categories or genres.
+- Display the total number of songs.
+- Create a graphical user interface (GUI).
+
+## 👨‍💻 Author
+
+**Laxita Jadhav**
+
+Python Programming Internship Project
+
+---
+
+*Built as part of my Python programming learning journey.*
